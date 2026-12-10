@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Turning+ML+concepts+into+shipped%2C+working+pipelines;SIH+2026+Satellite+AI+%26+96.4%25+Sleep+Apnea+ML;Building+with+PyTorch%2C+TensorFlow%2C+OpenCLIP+%26+LLMs;Open+to+AI%2FML+%26+Data+Science+internships&font=Fira+Code&center=true&width=750&height=40&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Turning+ML+concepts+into+shipped%2C+working+pipelines;96.4%25+accuracy+on+Sleep+Apnea+ML+pipeline;Building+with+Scikit-learn%2C+TensorFlow+%26+NLP;Open+to+AI%2FML+%26+Data+Science+internships&font=Fira+Code&center=true&width=750&height=40&duration=3000&pause=1000&color=58A6FF&vCenter=true" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,11 +20,11 @@
 
 ### 🧠 About Me
 
-I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a new encoder, a boosting algorithm, a tokenizer, or a vector retrieval pipeline — gets turned into a complete, end-to-end repo before I trust that I actually understand it.
+I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a new encoder, a boosting algorithm, a tuning strategy, or a tokenizer — gets turned into a complete, end-to-end repo before I trust that I actually understand it.
 
-- 🛰️ Built an air-gapped **Satellite Intelligence System** for **SIH 2026 (PS-26227, Ministry of Defence — DGIS)** using OpenCLIP ViT-B/32 & FAISS (`88.28 ms` mean query latency)
 - 💼 Completed **2 internships** at **Edunet Foundation (IBM SkillsBuild)** and **YuvaIntern (Agribusiness Division)**
-- 🫁 Engineered a **Sleep-Disordered Breathing Classifier** benchmarking 10 algorithms, Optuna-tuned to **96.4% accuracy**
+- 🫁 Flagship build: a **Sleep-Disordered Breathing Classifier** benchmarking 10 algorithms, Optuna-tuned to **96.4% accuracy**
+- 🫀 Built **CardioGuard-AI**, **MiniBPETokenizer**, and **Sherlock Smart Compose** (LSTM next-word predictor)
 - 🧩 Solved **180+ DSA & coding problems** across GeeksforGeeks and LeetCode (**50 Days Badge 2026**) — tracked on [Codolio](https://codolio.com/profile/mrrogue01)
 - 🎓 B.Tech CSE (AI & ML), Amity University Jharkhand — CGPA **8.04/10.0**, Class of 2028
 - 🎯 Open to **AI/ML, Deep Learning, and Data Science** internships
@@ -35,7 +35,7 @@ I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**ML, DL & AI:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2C3E50?style=flat-square&logo=xgboost&logoColor=white) ![Optuna](https://img.shields.io/badge/Optuna-2E86C1?style=flat-square&logo=optuna&logoColor=white) ![OpenCLIP](https://img.shields.io/badge/OpenCLIP-10B981?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-008080?style=flat-square)
+**ML, DL & AI:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2C3E50?style=flat-square&logo=xgboost&logoColor=white) ![Optuna](https://img.shields.io/badge/Optuna-2E86C1?style=flat-square&logo=optuna&logoColor=white)
 
 **Data Analysis & Visualization:** ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
@@ -46,18 +46,6 @@ I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a
 ---
 
 ### 🚀 Featured Projects
-
-#### 🛰️ [SIH PS-26227: Satellite Intelligence System](https://github.com/MR-ROGUE01/SIH-2026)
-`Python` `PyTorch` `OpenCLIP` `FAISS` `Scikit-learn` `Streamlit`
-
-Air-gapped semantic retrieval and multi-temporal change analysis system built for **Ministry of Defence (DGIS) — Smart India Hackathon 2026**:
-
-```
-Download → Tile (180×512px) → OpenCLIP Embed → FAISS Index → Search / Change Detection → KMeans → Streamlit UI
-```
-
-- Natural-language & image-to-image semantic search across **868 km²** (2020–2024, 6 epochs) with **88.28 ms** mean query latency
-- Multi-temporal change detection with seasonal penalty & quality masking (**34 raw → 9 high-confidence** changes) and 8-cluster KMeans terrain discovery
 
 #### 🫁 [Sleep-Disordered Breathing Detection](https://github.com/MR-ROGUE01/sleep-disordered-breathing-detection)
 `Python` `scikit-learn` `XGBoost` `Optuna` `pandas`
@@ -105,6 +93,11 @@ Pure-Python Byte-Level Byte Pair Encoding (BPE) tokenizer built from first princ
 `Python` `TensorFlow` `Keras` `NumPy`
 
 Sequence deep learning model trained on *The Adventures of Sherlock Holmes* (`6,305×100` Embedding, `150`-unit LSTM, Softmax output; `1.73M` trainable parameters), achieving **90.72% training accuracy** (`0.3295` loss) over a 16-token context window.
+
+#### 🫀 [CardioGuard-AI](https://github.com/MR-ROGUE01/CardioGuard-AI)
+`Python` `scikit-learn` `XGBoost` `Streamlit` `Plotly`
+
+End-to-end cardiovascular disease risk assessment pipeline comparing 7 classifiers (Logistic Regression, KNN, Decision Tree, Random Forest, AdaBoost, Gradient Boosting, XGBoost) with `GridSearchCV` / `RandomizedSearchCV` and an interactive Streamlit clinical analytics dashboard.
 
 #### 🌾 [AgriYield: Crop Yield Prediction Platform](https://github.com/MR-ROGUE01/agriyield-webapp) · [Live App](https://agriyield-webapp.vercel.app)
 `Python` `scikit-learn` `Next.js` `React` `JavaScript`
@@ -190,8 +183,8 @@ An ongoing series implementing core algorithms from first principles rather than
 
 ### 📍 Right Now
 
-- Advancing deep learning, PyTorch, and Transformer/LLM engineering projects
-- Building end-to-end applied AI pipelines (FastAPI, Streamlit, vector search)
+- Advancing deep learning, NLP, and end-to-end ML pipeline engineering
+- Building production-ready ML web apps with FastAPI & Streamlit
 - Preparing for **AI/ML & Data Science internships**
 
 ---
