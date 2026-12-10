@@ -20,11 +20,11 @@
 
 ### 🧠 About Me
 
-I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a new encoder, a boosting algorithm, a tuning strategy, or a tokenizer — gets turned into a complete, end-to-end repo before I trust that I actually understand it.
+I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a preprocessing pipeline, a boosting algorithm, a tokenizer, or an LSTM model — gets turned into a complete, end-to-end repo before I trust that I actually understand it.
 
-- 💼 Completed **2 internships** at **Edunet Foundation (IBM SkillsBuild)** and **YuvaIntern (Agribusiness Division)**
+- 💼 **Emerging Technologies Intern** at **Edunet Foundation (IBM SkillsBuild)** — AutoAI regression modeling on IBM watsonx.ai
 - 🫁 Flagship build: a **Sleep-Disordered Breathing Classifier** benchmarking 10 algorithms, Optuna-tuned to **96.4% accuracy**
-- 🫀 Built **CardioGuard-AI**, **MiniBPETokenizer**, and **Sherlock Smart Compose** (LSTM next-word predictor)
+- ⚡ Built **MiniBPETokenizer** (pure-Python Byte-Level BPE tokenizer + Streamlit demo) and **Sherlock Smart Compose** (Keras LSTM)
 - 🧩 Solved **180+ DSA & coding problems** across GeeksforGeeks and LeetCode (**50 Days Badge 2026**) — tracked on [Codolio](https://codolio.com/profile/mrrogue01)
 - 🎓 B.Tech CSE (AI & ML), Amity University Jharkhand — CGPA **8.04/10.0**, Class of 2028
 - 🎯 Open to **AI/ML, Deep Learning, and Data Science** internships
@@ -37,11 +37,11 @@ I'm an AI/ML undergraduate who learns by shipping. Every concept I pick up — a
 
 **ML, DL & AI:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2C3E50?style=flat-square&logo=xgboost&logoColor=white) ![Optuna](https://img.shields.io/badge/Optuna-2E86C1?style=flat-square&logo=optuna&logoColor=white)
 
-**Data Analysis & Visualization:** ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+**Data Analysis & Visualization:** ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 **Backend, Deployment & Tools:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
-**Core CS & Web:** ![DSA](https://img.shields.io/badge/DSA-00599C?style=flat-square) ![OOP](https://img.shields.io/badge/OOP-00599C?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-e38c00?style=flat-square&logo=postgresql&logoColor=white) ![OS](https://img.shields.io/badge/Operating%20Systems-555555?style=flat-square&logo=linux&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+**Core CS:** ![DSA](https://img.shields.io/badge/DSA-00599C?style=flat-square) ![OOP](https://img.shields.io/badge/OOP-00599C?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-e38c00?style=flat-square&logo=postgresql&logoColor=white) ![OS](https://img.shields.io/badge/Operating%20Systems-555555?style=flat-square&logo=linux&logoColor=white)
 
 ---
 
@@ -94,16 +94,6 @@ Pure-Python Byte-Level Byte Pair Encoding (BPE) tokenizer built from first princ
 
 Sequence deep learning model trained on *The Adventures of Sherlock Holmes* (`6,305×100` Embedding, `150`-unit LSTM, Softmax output; `1.73M` trainable parameters), achieving **90.72% training accuracy** (`0.3295` loss) over a 16-token context window.
 
-#### 🫀 [CardioGuard-AI](https://github.com/MR-ROGUE01/CardioGuard-AI)
-`Python` `scikit-learn` `XGBoost` `Streamlit` `Plotly`
-
-End-to-end cardiovascular disease risk assessment pipeline comparing 7 classifiers (Logistic Regression, KNN, Decision Tree, Random Forest, AdaBoost, Gradient Boosting, XGBoost) with `GridSearchCV` / `RandomizedSearchCV` and an interactive Streamlit clinical analytics dashboard.
-
-#### 🌾 [AgriYield: Crop Yield Prediction Platform](https://github.com/MR-ROGUE01/agriyield-webapp) · [Live App](https://agriyield-webapp.vercel.app)
-`Python` `scikit-learn` `Next.js` `React` `JavaScript`
-
-Full-stack crop yield prediction system achieving **Test R² of 0.8815** — Scikit-learn pipeline ported to pure JavaScript and deployed serverless on Vercel across **4 languages**. Companion ML repo: [`crop-yield-prediction`](https://github.com/MR-ROGUE01/crop-yield-prediction).
-
 #### 📦 ML Fundamentals, Built From Scratch
 `Python` `NumPy` `pandas`
 
@@ -124,10 +114,6 @@ An ongoing series implementing core algorithms from first principles rather than
 - Completed a 4-week technical internship covering Agentic AI, IBM Cloud, Cybersecurity, Quantum Computing, and applied AI/ML
 - Executed a Bitcoin Price Prediction AutoAI experiment on **IBM watsonx.ai**, evaluating regression pipelines using R², RMSE, and MAE
 
-**Machine Learning Intern — YuvaIntern** *(Agribusiness Division, Remote, May–Jun 2026)*
-- Built a Crop Yield Prediction model using Random Forest Regression on 10,000 agricultural records, achieving **R² of 0.8815**
-- Identified key yield drivers (rainfall, fertilizer usage, irrigation) and deployed the real-time browser prediction app on Vercel
-
 <details>
 <summary>🎓 Certifications</summary>
 <br>
@@ -147,9 +133,9 @@ An ongoing series implementing core algorithms from first principles rather than
 | Area | Where to look |
 |---|---|
 | 🤖 ML algorithms from scratch & tuning | [Notebook repos →](https://github.com/MR-ROGUE01?tab=repositories&q=&type=&language=jupyter+notebook&sort=) |
-| 🌐 Full-stack / deployed apps | [JavaScript & web repos →](https://github.com/MR-ROGUE01?tab=repositories&q=&type=&language=javascript&sort=) |
+| 🌐 FastAPI & backend practice | [fast_api_basics →](https://github.com/MR-ROGUE01/fast_api_basics) |
 | 🧩 DSA & problem solving | [Problem_solving (LeetCode via LeetHub) →](https://github.com/MR-ROGUE01/Problem_solving) |
-| 📊 Data & clinical ML builds | [CardioGuard-AI](https://github.com/MR-ROGUE01/CardioGuard-AI) · [Primetrade Analysis](https://github.com/MR-ROGUE01/primetrade-sentiment-trader-analysis) |
+| 📊 Data analysis | [Primetrade Sentiment Analysis](https://github.com/MR-ROGUE01/primetrade-sentiment-trader-analysis) · [Netflix EDA](https://github.com/MR-ROGUE01/Netflix-Data-Cleaning-EDA) |
 | 📌 Everything, freshest first | [All repositories →](https://github.com/MR-ROGUE01?tab=repositories&sort=updated) |
 
 ---
@@ -184,7 +170,7 @@ An ongoing series implementing core algorithms from first principles rather than
 ### 📍 Right Now
 
 - Advancing deep learning, NLP, and end-to-end ML pipeline engineering
-- Building production-ready ML web apps with FastAPI & Streamlit
+- Preparing clean ML web apps with FastAPI & Streamlit
 - Preparing for **AI/ML & Data Science internships**
 
 ---
