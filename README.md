@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/raj-kumar-gupta-a705aa325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://raj-neon-matrix.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://codolio.com/profile/mrrogue01"><img src="https://img.shields.io/badge/Codolio-FF6B00?style=flat-square&logo=leetcode&logoColor=white" /></a>
   <a href="mailto:rajkrgupta8757299494@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=MR-ROGUE01&style=flat-square&color=58A6FF&label=Profile+Views" />
@@ -177,7 +176,7 @@ An ongoing series implementing core algorithms from first principles rather than
 
 ### 📫 Reach Me
 
-**LinkedIn:** [raj-kumar-gupta-a705aa325](https://www.linkedin.com/in/raj-kumar-gupta-a705aa325/) · **Portfolio:** [raj-neon-matrix.vercel.app](https://raj-neon-matrix.vercel.app/) · **Codolio:** [mrrogue01](https://codolio.com/profile/mrrogue01) · **Email:** rajkrgupta8757299494@gmail.com
+**LinkedIn:** [raj-kumar-gupta-a705aa325](https://www.linkedin.com/in/raj-kumar-gupta-a705aa325/) · **Codolio:** [mrrogue01](https://codolio.com/profile/mrrogue01) · **Email:** rajkrgupta8757299494@gmail.com
 
 ```
 // I usually understand a concept only after breaking my code a few times 😄
